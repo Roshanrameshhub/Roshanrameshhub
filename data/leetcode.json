@@ -1,31 +1,31 @@
 {
   "username": "RoshanR_in",
-  "fetched_at": "2026-11-22T05:13:17.013659+00:00",
+  "fetched_at": "2026-12-06T05:55:18.482815+00:00",
   "profile": {
     "ranking": 759317,
     "reputation": 1,
     "avatar": "https://assets.leetcode.com/users/default_avatar.jpg"
   },
   "stats": {
-    "totalSolved": 537,
-    "totalQuestions": 4123,
-    "easySolved": 164,
-    "totalEasy": 978,
-    "mediumSolved": 288,
-    "totalMedium": 2152,
-    "hardSolved": 85,
-    "totalHard": 993,
-    "contributionPoint": 1597
+    "totalSolved": 574,
+    "totalQuestions": 4137,
+    "easySolved": 168,
+    "totalEasy": 979,
+    "mediumSolved": 313,
+    "totalMedium": 2160,
+    "hardSolved": 93,
+    "totalHard": 998,
+    "contributionPoint": 1745
   },
   "contest": {
-    "rating": 1972.860508864437,
-    "globalRanking": 26608,
-    "totalParticipants": 893251,
-    "topPercentage": 3.08,
-    "attended": 17
+    "rating": 1946.3861305408936,
+    "globalRanking": 30885,
+    "totalParticipants": 894850,
+    "topPercentage": 3.57,
+    "attended": 18
   },
   "badges": {
-    "count": 6,
+    "count": 7,
     "list": [
       {
         "name": "Knight",
@@ -41,6 +41,11 @@
         "name": "50 Days Badge 2026",
         "icon": "https://assets.leetcode.com/static_assets/others/50_1080_1080.png",
         "date": "2026-08-19"
+      },
+      {
+        "name": "Nov LeetCoding Challenge",
+        "icon": "/static/images/badges/dcc-2026-11.png",
+        "date": "2026-11-30"
       },
       {
         "name": "Oct LeetCoding Challenge",
@@ -63,31 +68,31 @@
     "fundamental": [
       {
         "name": "Array",
-        "count": 279
+        "count": 294
       },
       {
         "name": "Matrix",
-        "count": 42
+        "count": 45
       },
       {
         "name": "String",
-        "count": 106
+        "count": 114
       },
       {
         "name": "Simulation",
-        "count": 33
+        "count": 35
       },
       {
         "name": "Enumeration",
-        "count": 25
+        "count": 26
       },
       {
         "name": "Sorting",
-        "count": 55
+        "count": 60
       },
       {
         "name": "Stack",
-        "count": 44
+        "count": 45
       },
       {
         "name": "Queue",
@@ -99,7 +104,7 @@
       },
       {
         "name": "Two Pointers",
-        "count": 39
+        "count": 40
       }
     ],
     "intermediate": [
@@ -113,7 +118,7 @@
       },
       {
         "name": "Hash Table",
-        "count": 96
+        "count": 104
       },
       {
         "name": "Ordered Set",
@@ -121,23 +126,23 @@
       },
       {
         "name": "Graph Theory",
-        "count": 11
+        "count": 26
       },
       {
         "name": "Greedy",
-        "count": 58
+        "count": 61
       },
       {
         "name": "Binary Search",
-        "count": 54
+        "count": 57
       },
       {
         "name": "Depth-First Search",
-        "count": 48
+        "count": 64
       },
       {
         "name": "Breadth-First Search",
-        "count": 40
+        "count": 57
       },
       {
         "name": "Recursion",
@@ -145,7 +150,7 @@
       },
       {
         "name": "Sliding Window",
-        "count": 27
+        "count": 28
       },
       {
         "name": "Bit Manipulation",
@@ -153,11 +158,11 @@
       },
       {
         "name": "Math",
-        "count": 115
+        "count": 119
       },
       {
         "name": "Design",
-        "count": 16
+        "count": 17
       },
       {
         "name": "Iterator",
@@ -183,7 +188,7 @@
       },
       {
         "name": "Rolling Hash",
-        "count": 1
+        "count": 2
       },
       {
         "name": "Sweep Line",
@@ -191,7 +196,7 @@
       },
       {
         "name": "Backtracking",
-        "count": 20
+        "count": 21
       },
       {
         "name": "Quickselect",
@@ -199,7 +204,7 @@
       },
       {
         "name": "Dynamic Programming",
-        "count": 71
+        "count": 78
       },
       {
         "name": "Divide and Conquer",
@@ -211,7 +216,11 @@
       },
       {
         "name": "Union-Find",
-        "count": 16
+        "count": 26
+      },
+      {
+        "name": "Suffix Array",
+        "count": 1
       },
       {
         "name": "Binary Indexed Tree",
@@ -231,11 +240,11 @@
       },
       {
         "name": "Topological Sort",
-        "count": 1
+        "count": 5
       },
       {
         "name": "Shortest Path",
-        "count": 5
+        "count": 8
       }
     ]
   },
@@ -382,7 +391,20 @@
     "1794960000": 17,
     "1795046400": 1,
     "1795219200": 1,
-    "1795305600": 6
+    "1795305600": 10,
+    "1795392000": 6,
+    "1795478400": 10,
+    "1795564800": 16,
+    "1795651200": 4,
+    "1795737600": 2,
+    "1795824000": 1,
+    "1795910400": 1,
+    "1795996800": 12,
+    "1796083200": 5,
+    "1796169600": 4,
+    "1796256000": 1,
+    "1796342400": 8,
+    "1796428800": 1
   },
   "languages": [
     "C++"
